@@ -22,7 +22,8 @@
   <p><strong>What the game server keeps:</strong></p>
   <ul>
     <li>The game itself, as the game master made it: the character cards, story pages, pictures, stickers and dice.</li>
-    <li>For each device that has joined, a random device number, a scrambled copy (a hash) of its key, which game and which player card it belongs to, and the date it joined, so the right device gets the right card. None of that says who you are.</li>
+    <li>For each device that has joined, a random device number, a scrambled copy (a hash) of its key, which game and which player card it belongs to, and the date its key was made, so the right device gets the right card. None of that says who you are.</li>
+    <li>For up to six hours, a count of wrong pairing codes: a hash of the wrong code, the number of tries and the time of the last one, so nobody can guess codes. It holds no device or IP address, and it is deleted after six hours.</li>
   </ul>
 
   <p><strong>What it doesn't keep:</strong> your IP address, when or how often you sync, what you look at, or anything from your conversations. Pairing codes are deleted once used. When the game master removes a device, its record is deleted.</p>
