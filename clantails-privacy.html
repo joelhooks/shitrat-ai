@@ -23,6 +23,7 @@
   <ul>
     <li>The game itself, as the game master made it: the character cards, story pages, pictures, stickers and dice.</li>
     <li>For each device that has joined, a random device number, a scrambled copy (a hash) of its key, which game and which player card it belongs to, and the date its key was made, so the right device gets the right card. None of that says who you are.</li>
+    <li>For each device that has joined, its Apple push address (a push token), so the game server can ask Apple to wake Clan Tails quietly when the game changes and it can fetch the update in the background. These pushes show nothing on screen: no notification, sound or badge. The token is deleted with the device's record.</li>
     <li>For up to six hours, a count of wrong pairing codes: a hash of the wrong code, the number of tries and the time of the last one, so nobody can guess codes. It holds no device or IP address, and it is deleted after six hours.</li>
   </ul>
 
@@ -42,7 +43,7 @@
 
   <p>To have a device's record deleted, ask your game master to remove it.</p>
 
-  <p class="post-date">Updated 2026-12-19 (sharing a story, saving to Photos, dice rolls)</p>
+  <p class="post-date">Updated 2026-12-19 (sharing a story, saving to Photos, dice rolls, background updates)</p>
 </main>
 </body>
 </html>
